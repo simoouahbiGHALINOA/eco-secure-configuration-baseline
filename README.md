@@ -78,3 +78,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-secure-configuration-baseline) | [README](https://github.com/simoouahbiGHALINOA/eco-secure-configuration-baseline#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-secure-configuration-baseline/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Secure Configuration Baseline
+
+**About 🧭:** Secure Configuration Baseline is an ECO-SYS project concept 🎚️ for Defensive cybersecurity, documented in a dedicated repository.
+
+⚙️ **Website:** [https://simoouahbighalinoa.github.io/eco-secure-configuration-baseline/](https://simoouahbighalinoa.github.io/eco-secure-configuration-baseline/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥨
+
+🐿 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
