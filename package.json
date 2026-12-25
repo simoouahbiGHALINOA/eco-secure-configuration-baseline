@@ -1,5 +1,5 @@
 {
-  "name": "eco-secure-configuration-baseline",
+  "name": "@eco/secure-configuration-baseline",
   "version": "1.0.0",
   "private": true,
   "type": "module",
